@@ -1,0 +1,26 @@
+{
+  "galten-varmevaerk": {
+    "name": "Galten Varmeværk",
+    "cvr": "43727516",
+    "tariffs": [
+      {
+        "start": "2026-07-01",
+        "end": "2026-12-31",
+        "dkk_per_mwh": 468.75,
+        "source": "https://www.galten-varmevaerk.dk/media/l15jnaac/takster-juli-2026.pdf"
+      },
+      {
+        "start": "2027-01-01",
+        "end": "2027-02-28",
+        "dkk_per_mwh": 515,
+        "source": "https://www.galten-varmevaerk.dk/media/uqpk0jrc/takstblad-2027-11-282.pdf"
+      },
+      {
+        "start": "2027-03-01",
+        "end": "2027-12-31",
+        "dkk_per_mwh": 750,
+        "source": "https://www.galten-varmevaerk.dk/media/bw0busef/takstblad-2027-13-112.pdf"
+      }
+    ]
+  }
+}

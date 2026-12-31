@@ -1,0 +1,15 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Vælg fjernvarmeværk",
+        "data": {
+          "provider": "Fjernvarmeværk"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Værket er allerede tilføjet."
+    }
+  }
+}

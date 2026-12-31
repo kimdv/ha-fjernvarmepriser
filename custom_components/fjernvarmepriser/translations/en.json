@@ -1,0 +1,15 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Select district heating supplier",
+        "data": {
+          "provider": "Supplier"
+        }
+      }
+    },
+    "abort": {
+      "already_configured": "Supplier already configured."
+    }
+  }
+}
